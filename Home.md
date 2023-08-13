@@ -13,7 +13,7 @@
 
 | Nombre | Ubicación (url/directorio) | Propósito |
 |---|---|---|
-| grupo7_backend-proyecto-final  | https://github.com/crevelandiagu/grupo7_backend-proyecto-final  |  |
+| grupo7_backend-proyecto-final  | https://github.com/crevelandiagu/grupo7_backend-proyecto-final  | contiene el backend para  |
 | grupo7_frontend-proyecto-final | https://github.com/crevelandiagu/grupo7_frontend-proyecto-final |  |
 | grupo7_movil-proyecto-final    | https://github.com/crevelandiagu/grupo7_movil-proyecto-final    |  |
 
