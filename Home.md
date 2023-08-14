@@ -13,9 +13,9 @@
 
 | Nombre | Ubicación (url/directorio) | Propósito |
 |---|---|---|
-| grupo7_backend-proyecto-final  | https://github.com/crevelandiagu/grupo7_backend-proyecto-final  | contiene el backend para  |
-| grupo7_frontend-proyecto-final | https://github.com/crevelandiagu/grupo7_frontend-proyecto-final |  |
-| grupo7_movil-proyecto-final    | https://github.com/crevelandiagu/grupo7_movil-proyecto-final    |  |
+| grupo7_backend-proyecto-final  | https://github.com/crevelandiagu/grupo7_backend-proyecto-final  | Contiene el backend para el experimento de arquitectura |
+| grupo7_frontend-proyecto-final | https://github.com/crevelandiagu/grupo7_frontend-proyecto-final | Contiene el frontend para el experimento de arquitectura |
+| grupo7_movil-proyecto-final    | https://github.com/crevelandiagu/grupo7_movil-proyecto-final    | Contiene la aplicacion movil para el experimento de arquitectura |
 
 ### Ramas
 
@@ -29,7 +29,7 @@
 
  | Acción               | Quién                                                     | Cuándo                       | Dónde                  |
 |----------------------|-----------------------------------------------------------|------------------------------|------------------------|
-| crear rama HU<<XXX>> | Integrantes del equipo                                    | para cada  HU a realizar     | Repositorio principal  |
-| merge a develop      | El integrante del equipo que realizo el cambio            | cuando el cambio es estable  | Repositorio principal   |
-| merge a main       | pipelines definido para el proposito o integrante del equipo  | al finalizar cada sprint  | Repositorio principal   |
+| Crear rama HU<<XXX>> | Integrantes del equipo                                    | para cada  HU a realizar     | Repositorio principal  |
+| Merge a develop      | El integrante del equipo que realizo el cambio            | cuando el cambio es estable  | Repositorio principal   |
+| Merge a main       | pipelines definido para el proposito o integrante del equipo  | al finalizar cada sprint  | Repositorio principal   |
                                      
