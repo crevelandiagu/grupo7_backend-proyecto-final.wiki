@@ -2,12 +2,12 @@
 
 ### Integrantes
 
-| Nombre | Correo | 
-|---|---|
-|Cristian Estivend Velandia Guacaneme |c.velandiag@uniandes.edu.co |
-|Jose Esau Bedoya Vergara             |je.bedoya@uniandes.edu.co |
-|Carlos Arturo Castro Vasquez         |ca.castrov12@uniandes.edu.co |
-|Daniel Andres Huertas Mercado        |d.huertasm@uniandes.edu.co |
+|           Nombre                    |Correo                         | Rol |
+|-------------------------------------|-------------------------------|---------|
+|Cristian Estivend Velandia Guacaneme |c.velandiag@uniandes.edu.co    |Lider Tecnico|
+|Jose Esau Bedoya Vergara             |je.bedoya@uniandes.edu.co      |Proyect Manager|
+|Carlos Arturo Castro Vasquez         |ca.castrov12@uniandes.edu.co   |Infrastuctura|
+|Daniel Andres Huertas Mercado        |d.huertasm@uniandes.edu.co     |Sr Software Developer|
 
 ### Flujo de trabajo 
 
